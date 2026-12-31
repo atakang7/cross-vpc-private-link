@@ -59,7 +59,3 @@ resource "aws_vpc_endpoint" "ec2messages" {
   private_dns_enabled = true
   tags                = { Name = "${var.name}-ec2messages-endpoint" }
 }
-
-output "security_group_id" {
-  value = aws_security_group.ssm_endpoints.id
-}
