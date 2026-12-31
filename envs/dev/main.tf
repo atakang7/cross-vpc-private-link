@@ -43,19 +43,3 @@ module "client_vpn" {
   app_port               = 8080
   allowed_app_sg_ids     = [module.privatelink_consumer.endpoint_security_group_id]
 }
-
-output "private_dns_hello" {
-  value = module.privatelink_consumer.private_dns_name
-}
-
-output "vpce_dns" {
-  value = module.privatelink_consumer.endpoint_dns
-}
-
-output "vpn_endpoint" {
-  value = module.client_vpn.endpoint_id
-}
-
-output "vpn_dns" {
-  value = module.client_vpn.dns_name
-}
